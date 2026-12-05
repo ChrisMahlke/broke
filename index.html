@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+  <title>Broke</title>
+  <meta name="description" content="A private budget for one person, on iPhone, iPad and Mac. It never connects to a bank.">
+  <meta property="og:title" content="Broke">
+  <meta property="og:description" content="A private budget for one person, on iPhone, iPad and Mac. It never connects to a bank.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chrismahlke.github.io/broke/">
+  <meta property="og:image" content="https://chrismahlke.github.io/broke/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Broke: a private budget for iPhone, iPad and Mac, with two iPhone screens of the month's budget and a receipt read on the device">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://chrismahlke.github.io/broke/og-image.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script src="theme.js"></script>
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="./"><img src="icon.png" alt="">broke</a>
+      <div class="top-actions">
+        <nav aria-label="Pages">
+          <a href="./" aria-current="page">About</a>
+          <a href="support/">Support</a>
+          <a href="privacy/">Privacy</a>
+          <a href="license/">License</a>
+        </nav>
+        <button class="theme" type="button" aria-label="Switch theme">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01: the opening -->
+    <section class="hero">
+      <div class="marker" aria-hidden="true">
+        <div class="count"><b>01</b><span>/ 04</span></div>
+        <div class="vertical">Ledger // iOS · iPadOS · macOS</div>
+        <div class="year">2026</div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-meta">
+          <div><b>Planned</b><span>·</span><span>Spent</span><span>·</span><span>Left</span></div>
+          <div class="aside"><span>On device</span><span>·</span><span>No bank</span><span>·</span><span>No server</span></div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-id">
+              <img src="icon.png" width="96" height="96" alt="Broke's icon">
+              <div>
+                <span class="store">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+                  A personal app, not on the App Store
+                </span>
+                <div class="platforms-line">iPhone · iPad · Mac</div>
+              </div>
+            </div>
+
+            <h1>a quiet ledger<br>for one.</h1>
+
+            <p class="lede">A private budget for one person, on iPhone, iPad and Mac. Type an amount, say a purchase out loud, or photograph a receipt, and Broke shows what you planned, what you've spent and what's left.</p>
+            <p class="sublede">It never connects to a bank. What it hears and reads is understood on the device, and your records stay on your devices and in your own iCloud.</p>
+
+            <div class="actions">
+              <a class="button primary" href="#gallery">See it in action <span aria-hidden="true">↓</span></a>
+              <a class="button secondary" href="privacy/">Privacy <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <figure class="hero-shot">
+            <img src="screenshots/iphone/overview.png" width="1320" height="2868" alt="Overview for December 2026: a budget of $3,400.00, $1,613.44 spent and $1,786.56 left, with a ring at 47% spent and a square for every day of the month">
+            <figcaption>
+              <div class="what">Demo data</div>
+              <div class="title">The month, set out like a sum, with a square for every day</div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02: what it is and does -->
+    <section class="section" id="about">
+      <p class="tag">02 // About Broke</p>
+
+      <div class="about-grid">
+        <div>
+          <h2>a budget that never touches a bank.</h2>
+          <p>Broke is a ledger you keep yourself. Every entry is something you typed, said, photographed or imported, and nothing is saved until you've checked it.</p>
+          <p class="small">No bank connection, no server, no ads, no tracking. A personal project, installed through Xcode, so it isn't on the App Store.</p>
+        </div>
+
+        <div>
+          <h3>What it does</h3>
+          <ol class="numbered">
+            <li>Opens on the amount: type it, pick a category, save</li>
+            <li>Hears a purchase said out loud, and drafts it for you to check</li>
+            <li>Reads a receipt item by item, on the device</li>
+            <li>Reads a photographed card or bank statement, and skips what's already recorded</li>
+            <li>Sets the month out like a sum, with a square for every day</li>
+            <li>Plans by category, with recurring bills and reminders</li>
+            <li>Compares your spending with the period before</li>
+            <li>Syncs through your own iCloud, and locks with Face ID or Touch ID</li>
+          </ol>
+        </div>
+
+        <div class="tile">
+          <div>
+            <h3>Read on the device</h3>
+            <div class="frame">
+              <img src="screenshots/thumbs/iphone/receipt.jpg" width="480" height="1043" loading="lazy" alt="A Trader Joe's receipt read on the device: a total of $25.62, with the subtotal, the tax and five items">
+            </div>
+            <p class="note">Apple Intelligence drafts the entry. Code checks every amount, date and category, and nothing is saved until you tap Save.</p>
+          </div>
+          <div class="foot">No cloud AI</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03: screenshots; gallery.js opens them at full size -->
+    <section class="section" id="gallery">
+      <div class="gallery-head">
+        <div>
+          <p class="tag">03 // Screenshots</p>
+          <h2>iPhone &amp; Mac</h2>
+        </div>
+        <p>From Broke's demo sandbox: every name and amount is invented. Select a screenshot to see it at full size.</p>
+      </div>
+
+      <h3 class="device">iPhone <span>· iOS 26 or later</span></h3>
+      <ul class="shots" data-size="1320 2868">
+        <li><a class="card" href="screenshots/iphone/overview.png">
+          <span class="card-head"><b>01</b><span>December 2026</span></span>
+          <span class="frame"><img src="screenshots/thumbs/iphone/overview.jpg" width="480" height="1043" alt="Overview for December 2026: a budget of $3,400.00, $1,613.44 spent and $1,786.56 left, with a ring at 47% spent and a square for every day of the month"></span>
+          <span class="caption">Overview</span>
+          <span class="detail">The month, set out like a sum</span>
+        </a></li>
+        <li><a class="card" href="screenshots/iphone/entry.png">
+          <span class="card-head"><b>02</b><span>New expense</span></span>
+          <span class="frame"><img src="screenshots/thumbs/iphone/entry.jpg" width="480" height="1043" alt="The new expense sheet, amount first: $24.80, with categories, an account and a number pad"></span>
+          <span class="caption">Amount first</span>
+          <span class="detail">Type it, pick a category, save</span>
+        </a></li>
+        <li><a class="card" href="screenshots/iphone/receipt.png">
+          <span class="card-head"><b>03</b><span>Receipt</span></span>
+          <span class="frame"><img src="screenshots/thumbs/iphone/receipt.jpg" width="480" height="1043" alt="A Trader Joe's receipt read on the device: a total of $25.62, with the subtotal, the tax and five items"></span>
+          <span class="caption">A receipt, read</span>
+          <span class="detail">Item by item, on the device</span>
+        </a></li>
+        <li><a class="card" href="screenshots/iphone/statement.png">
+          <span class="card-head"><b>04</b><span>Statement</span></span>
+          <span class="frame"><img src="screenshots/thumbs/iphone/statement.jpg" width="480" height="1043" loading="lazy" alt="Reviewing a photographed bank statement: 4 transactions are not in Broke yet and 6 already are, with $120.58 out and $0.42 in to add"></span>
+          <span class="caption">A bank statement</span>
+          <span class="detail">4 rows not in Broke yet</span>
+        </a></li>
+        <li><a class="card" href="screenshots/iphone/transactions.png">
+          <span class="card-head"><b>05</b><span>December 2026</span></span>
+          <span class="frame"><img src="screenshots/thumbs/iphone/transactions.jpg" width="480" height="1043" loading="lazy" alt="Transactions for December 2026, grouped by day: $1,613.44 spent, $2,450 income and 12 transactions"></span>
+          <span class="caption">Transactions</span>
+          <span class="detail">Grouped by day</span>
+        </a></li>
+        <li><a class="card" href="screenshots/iphone/budgets.png">
+          <span class="card-head"><b>06</b><span>Dark theme</span></span>
+          <span class="frame"><img src="screenshots/thumbs/iphone/budgets.jpg" width="480" height="1043" loading="lazy" alt="Budgets in the dark theme: a $3,400 monthly budget, 47% spent, and what's left for housing, groceries and dining"></span>
+          <span class="caption">Budgets</span>
+          <span class="detail">The plan, and each category</span>
+        </a></li>
+        <li><a class="card" href="screenshots/iphone/insights.png">
+          <span class="card-head"><b>07</b><span>3 months</span></span>
+          <span class="frame"><img src="screenshots/thumbs/iphone/insights.jpg" width="480" height="1043" loading="lazy" alt="Insights in the dark theme over three months: what was spent, earned and kept, and spending by month against the period before"></span>
+          <span class="caption">Insights</span>
+          <span class="detail">Against the period before</span>
+        </a></li>
+        <li><div class="card info">
+          <span class="card-head"><b>08</b><span>By design</span></span>
+          <span class="frame">
+            <strong>Never a bank</strong>
+            <p>Every entry is something you typed, said, photographed or imported. Broke has no way to reach a bank.</p>
+          </span>
+          <span class="caption">No bank</span>
+          <span class="detail">Only what you enter</span>
+        </div></li>
+      </ul>
+
+      <h3 class="device">Mac <span>· macOS 26 or later</span></h3>
+      <ul class="shots mac" data-size="2704 2042">
+        <li><a class="card" href="screenshots/mac/overview.png">
+          <span class="card-head"><b>09</b><span>Overview</span></span>
+          <span class="frame"><img src="screenshots/thumbs/mac/overview.jpg" width="960" height="725" loading="lazy" alt="Broke on the Mac: Overview beside a sidebar, with the month's budget, the bills coming up and recent transactions"></span>
+          <span class="caption">Overview on the Mac</span>
+          <span class="detail">Bills coming up, beside the month</span>
+        </a></li>
+        <li><a class="card" href="screenshots/mac/transactions.png">
+          <span class="card-head"><b>10</b><span>Transactions</span></span>
+          <span class="frame"><img src="screenshots/thumbs/mac/transactions.jpg" width="960" height="725" loading="lazy" alt="Transactions on the Mac, grouped by day, with the selected purchase's details beside the list"></span>
+          <span class="caption">Transactions</span>
+          <span class="detail">The list beside the detail</span>
+        </a></li>
+      </ul>
+    </section>
+
+    <dialog class="viewer" aria-label="Screenshot" tabindex="-1">
+      <div class="viewer-body">
+        <div class="viewer-bar upper">
+          <div><span class="viewer-title"></span><span class="viewer-count"></span></div>
+          <button class="close" type="button">Close ✕</button>
+        </div>
+        <div class="viewer-frame"><img alt=""></div>
+        <div class="viewer-bar lower">
+          <button class="step" type="button" data-step="-1" aria-label="Previous screenshot">← Prev</button>
+          <span class="viewer-detail"></span>
+          <button class="step" type="button" data-step="1" aria-label="Next screenshot">Next →</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- 04: devices and language -->
+    <section class="section last">
+      <p class="tag">04 // Platforms &amp; Language</p>
+
+      <div class="split">
+        <div>
+          <h3>Supported devices</h3>
+          <ul class="panels">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+              <div><strong>iPhone</strong><small>iOS 26 or later, with a widget and Lock Screen controls</small></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M11 18.5h2"/></svg>
+              <div><strong>iPad</strong><small>iPadOS 26 or later</small></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M1.5 19.5h21"/></svg>
+              <div><strong>Mac</strong><small>macOS 26 or later, a native Mac app with a menu bar item</small></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+              <div><strong>No bank, no server, no tracking</strong><small>Your records stay on your devices and in your own iCloud. <a href="privacy/">Privacy policy</a></small></div>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Language</h3>
+          <ul class="languages">
+            <li><span class="flag" aria-hidden="true">🇺🇸</span><span lang="en">English</span></li>
+          </ul>
+          <p class="note">Broke is in English. Amounts use the currency you choose, and dates follow your region.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="who"><b>broke</b><span>·</span><span>© 2026 M10 LLC</span></div>
+      <nav aria-label="Footer">
+        <a href="./">About</a>
+        <a href="support/">Support</a>
+        <a href="privacy/">Privacy</a>
+        <a href="license/">License</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,13 @@
+name: Ask a question
+description: About how Broke works, or about its privacy policy.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: The [Support page](https://chrismahlke.github.io/broke/support/) may already have the answer. Issues are public, so leave out anything you'd rather not share, such as amounts or account names.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
