@@ -5,7 +5,7 @@
 <h1 align="center">Broke</h1>
 
 <p align="center">
-  A private budget for one person, on iPhone, iPad and Mac.<br>
+  A private budget for iPhone, iPad and Mac.<br>
   <a href="https://chrismahlke.github.io/broke/">Website</a> ·
   <a href="https://chrismahlke.github.io/broke/privacy/">Privacy</a> ·
   <a href="https://github.com/ChrisMahlke/broke/issues/new/choose">Ask a question</a>
